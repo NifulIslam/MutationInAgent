@@ -1,0 +1,19 @@
+embedding model
+
+Classification: embedding model describes the unintended fallback from local MiniLM embeddings to OpenAI embeddings. The direct cause is omission of service_context when reloading the index.
+
+An index is constructed with local embeddings but reloaded without its ServiceContext, falling back to another embedding model.
+Fix: Pass service_context=SERVICE_CONTEXT to load_index_from_storage.
+
+Source: https://github.com/run-llama/llama_index/issues/7221
+Fix evidence: https://github.com/run-llama/llama_index/issues/7221#issuecomment-1673975890
+
+Shared reproduction adaptations: Pin the historical ServiceContext API, use a real cached MiniLM embedding model, and use temporary real storage. No MockLLM or fake embeddings. The context is omitted only when reloading in the buggy version. This is a retrieval/embedding reproduction, not generated-answer evaluation.
+
+Validation status: both versions compile/import and the intended configuration difference was checked with real libraries. No hosted generation calls were performed.
+
+Historical compatibility: both copies use the same real GPT-4 client solely for ServiceContext metadata; the reproduction performs real local embeddings/retrieval and never requests LLM text generation. This pinned 0.7.22 library predates GPT-4o metadata.
+
+Shared SDK compatibility: the historical library's old fixed-length API-key syntax check is updated to accept genuine modern sk- project/service key formats. Server authentication is unchanged; no fake key or mock model is used.
+
+Actual local MiniLM embedding, index persistence, fixed-context reload and retrieval passed. Buggy reload was confirmed to select OpenAIEmbedding instead of the supplied local embedding. No hosted embedding query was performed.

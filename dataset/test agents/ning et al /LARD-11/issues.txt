@@ -1,0 +1,8 @@
+temperature
+
+temperature = 0.7 instead of 0.0.
+Fix: Restore temperature = 0.0.
+
+Same operator family as ADAL-08; not independent operator diversity. Repeated output/format tests needed.
+Both versions use the same model unless model name itself is the faulty operator.
+Source: https://github.com/KevinHeiwa/AgentDefect/blob/30cec737ae3be416696ad867a27408aba2f6d6d4/Data/AgentTest/LARD/LARD-11/llm_agents/llm.py#L12

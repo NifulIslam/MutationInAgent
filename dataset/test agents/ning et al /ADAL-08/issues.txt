@@ -1,0 +1,4 @@
+temperature
+
+temperature = 0.9 
+Our expeirment shows with high temperature, the agent fails to correctly invoke tool. Passed parameter format is incorrect.

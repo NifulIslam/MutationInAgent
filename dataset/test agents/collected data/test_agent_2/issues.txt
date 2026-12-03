@@ -1,0 +1,2 @@
+endpoint
+GPT-5 function tools with reasoning are rejected on chat completions, so those models use the Responses API

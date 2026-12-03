@@ -1,0 +1,4 @@
+llama-index-core
+llama-index-llms-openai
+python-dotenv>=1.0
+llama-index-embeddings-openai

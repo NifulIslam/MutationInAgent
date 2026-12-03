@@ -1,0 +1,8 @@
+langchain>=0.2,<0.3
+langchain-core>=0.2,<0.3
+langchain-community>=0.2,<0.3
+langchain-openai>=0.1,<0.2
+python-dotenv==1.0.0
+wikipedia
+langchainhub
+numexpr

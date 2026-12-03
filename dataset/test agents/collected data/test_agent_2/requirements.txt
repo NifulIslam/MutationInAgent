@@ -1,0 +1,4 @@
+langchain>=1.0
+langchain-openai
+langchain-core
+python-dotenv==1.0.0

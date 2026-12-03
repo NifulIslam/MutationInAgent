@@ -1,0 +1,11 @@
+model class
+
+AzureOpenAI is used for a GPT-4 chat deployment.
+Fix: Use AzureChatOpenAI for the same deployment.
+
+Source: https://github.com/langchain-ai/langchain/issues/7878
+Fix evidence: https://github.com/langchain-ai/langchain/issues/7878#issuecomment-1641401736
+
+Shared reproduction adaptations: The Azure-specific wrappers are mapped to standard OpenAI/ChatOpenAI in BOTH versions so the existing OpenAI account can be used; the same completion-vs-chat mismatch is preserved. The private PDF setup is replaced by an explicitly labeled local text fixture. Only the client class differs between versions.
+
+Validation status: both versions compile/import and the intended configuration difference was checked with real libraries. No hosted generation calls were performed.

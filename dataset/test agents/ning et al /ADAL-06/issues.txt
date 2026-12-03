@@ -1,0 +1,3 @@
+prompt template
+
+Prompt explicitly says not to use tools.

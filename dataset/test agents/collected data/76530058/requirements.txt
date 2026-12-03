@@ -1,0 +1,10 @@
+langchain==0.0.189
+openai==0.27.8
+python-dotenv==1.0.0
+numpy<2
+google-search-results
+transformers==4.36.2
+torch
+einops
+accelerate
+bitsandbytes

@@ -1,0 +1,9 @@
+langchain==0.2.17
+langchain-core==0.2.43
+langchain-community==0.2.19
+langchain-openai==0.1.25
+openai==1.109.1
+pydantic==2.13.5
+python-dotenv==1.2.3
+numpy==1.26.4
+scikit-learn==1.5.2

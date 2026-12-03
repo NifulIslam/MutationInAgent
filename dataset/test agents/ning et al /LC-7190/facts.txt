@@ -1,0 +1,5 @@
+Local test fixture: Aster Research is based in Montreal, Quebec.
+
+Aster Research was established in 2020 and studies renewable energy.
+
+Its laboratory director is Morgan Lee.

@@ -1,0 +1,8 @@
+model name
+
+model is an empty string.
+Fix: Restore model = "gpt-4o".
+
+An empty model ID is invalid. The supplied fail-soft code can return LLMError rather than crash; the oracle must distinguish that from a real answer.
+Both versions use the same model unless model name itself is the faulty operator.
+Source: https://github.com/KevinHeiwa/AgentDefect/blob/30cec737ae3be416696ad867a27408aba2f6d6d4/Data/AgentTest/MNFT/MNFT-02/llm_agents/llm.py#L11

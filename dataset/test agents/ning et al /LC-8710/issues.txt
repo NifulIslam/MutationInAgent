@@ -1,0 +1,11 @@
+input key
+
+ConversationKGMemory has no selected input key while the prompt supplies adjective and subject.
+Fix: Set input_key="adjective" (or the intended single memory input).
+
+Source: https://github.com/langchain-ai/langchain/issues/8710
+Fix evidence: https://github.com/langchain-ai/langchain/issues/8710#issuecomment-1664729284
+
+Shared reproduction adaptations: Use the original two-input joke prompt and real ConversationKGMemory; use the configured ChatOpenAI model in both copies. Only the memory input_key setting differs.
+
+Validation status: both versions compile/import and the intended configuration difference was checked with real libraries. No hosted generation calls were performed.

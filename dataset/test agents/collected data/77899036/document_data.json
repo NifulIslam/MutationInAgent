@@ -1,0 +1,27 @@
+{
+  "seed": 77899036,
+  "origin": "User-authorized generated test documents; not original Stack Overflow files",
+  "facts": {
+    "organization": "Cedar Research",
+    "annual_leave_days": 27,
+    "onboarding_days": 9,
+    "policy_year": 2026,
+    "projects": [
+      {
+        "project": "Cobalt",
+        "experiment_credits": 20000,
+        "owner": "Mira"
+      },
+      {
+        "project": "Juniper",
+        "experiment_credits": 60000,
+        "owner": "Arun"
+      },
+      {
+        "project": "Orion",
+        "experiment_credits": 52000,
+        "owner": "Lena"
+      }
+    ]
+  }
+}

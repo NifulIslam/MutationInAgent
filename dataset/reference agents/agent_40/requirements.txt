@@ -1,0 +1,4 @@
+llama-index-core
+llama-index-llms-openai
+tavily-python
+python-dotenv>=1.0

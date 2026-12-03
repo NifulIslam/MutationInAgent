@@ -1,0 +1,12 @@
+langchain==0.2.17
+langchain-core==0.2.43
+langchain-community==0.2.19
+python-dotenv
+numpy<2
+numexpr
+transformers==4.48.3
+torch>=2.9
+accelerate>=1.0,<2
+bitsandbytes>=0.48,<0.50
+sentencepiece==0.2.0
+protobuf>=4.25,<6

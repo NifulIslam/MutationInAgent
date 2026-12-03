@@ -1,0 +1,11 @@
+input key
+
+ConversationalRetrievalChain is invoked with query, but requires question.
+Fix: Change the invocation dictionary key from query to question.
+
+Source: https://github.com/langchain-ai/langchain/issues/7190
+Fix evidence: https://github.com/langchain-ai/langchain/issues/7190#issuecomment-1623646508
+
+Shared reproduction adaptations: Replace the unavailable chatDb with a real TF-IDF retriever over local text. Use the author-reported working memory configuration identically in both copies, isolating only the invocation key.
+
+Validation status: both versions compile/import and the intended configuration difference was checked with real libraries. No hosted generation calls were performed.

@@ -1,0 +1,3 @@
+prompt template
+
+Prompt no longer explicitly restricts Action to the supplied tool names.

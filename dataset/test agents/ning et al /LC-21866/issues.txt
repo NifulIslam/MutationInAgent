@@ -1,0 +1,11 @@
+prompt template
+
+A custom few-shot SQL prompt lacks tools, tool_names and agent_scratchpad required by ReAct.
+Fix: Use a ReAct-compatible prompt, such as the reported hwchase17/react prompt, or add the required fields.
+
+Source: https://github.com/langchain-ai/langchain/issues/21866
+Fix evidence: https://github.com/langchain-ai/langchain/issues/21866#issuecomment-2132282433
+
+Shared reproduction adaptations: Replace private MySQL/few-shot modules with a real local SQLite fixture and an explicitly incomplete custom prompt. Keep the same ReAct agent and model in both copies. Only the SQL_PROMPT string differs.
+
+Validation status: both versions compile/import and the intended configuration difference was checked with real libraries. No hosted generation calls were performed.
