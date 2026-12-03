@@ -1,0 +1,14 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+outputs/
+**/mutants/
+**/executions/
+**/evaluation.log
+**/original_answers.json
+**/evaluation.json
+**/killability.json
+**/regex_proposals.json
